@@ -1,0 +1,53 @@
+### IntelliJ IDEA HTTP Client - open this file in IntelliJ and click the ▶ icon next to a request.
+### The application must be running (http://localhost:8080).
+
+### Application info
+GET http://localhost:8080/api/info
+
+### Get all students
+GET http://localhost:8080/api/students
+
+### Get student by id
+GET http://localhost:8080/api/students/1
+
+### Filter students by name (case-insensitive, partial match)
+GET http://localhost:8080/api/students?name=John
+
+### Create a student -> 201 Created
+POST http://localhost:8080/api/students
+Content-Type: application/json
+
+{
+  "name": "Maria Nowak",
+  "email": "maria.nowak@example.com",
+  "course": "Software Engineering"
+}
+
+### Update a student -> 200 OK
+PUT http://localhost:8080/api/students/1
+Content-Type: application/json
+
+{
+  "name": "John Smith",
+  "email": "john.smith@vistula.edu.pl",
+  "course": "Artificial Intelligence"
+}
+
+### Delete a student -> 204 No Content
+DELETE http://localhost:8080/api/students/2
+
+### Error: student does not exist -> 404 Not Found
+GET http://localhost:8080/api/students/9999
+
+### Error: invalid data -> 400 Bad Request
+POST http://localhost:8080/api/students
+Content-Type: application/json
+
+{
+  "name": "",
+  "email": "not-an-email",
+  "course": "Java"
+}
+
+### Statistics (implemented by partner via Pull Request)
+GET http://localhost:8080/api/students/statistics
