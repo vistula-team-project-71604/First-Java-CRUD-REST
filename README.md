@@ -169,5 +169,5 @@ Screenshots are in the [`doc`](doc) directory:
 
 ## Pull Requests
 
-- Partner's PR to this repository (statistics endpoint): _link to merged PR_
-- My PR to the partner's repository (statistics endpoint): _link to merged PR_
+- Partner's PR to this repository (statistics endpoint): https://github.com/vistula-team-project-71604/First-Java-CRUD-REST/pull/1
+- My PR to the partner's repository (statistics endpoint): https://github.com/vistula-team-project-72661/First-Java-CRUD-REST/pull/1
